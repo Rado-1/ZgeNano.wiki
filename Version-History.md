@@ -1,3 +1,8 @@
+# v1.0 - (2016-12-21)
+
+Added:
+  * Support for SVGZ (compressed SVG) files; uses [tinf library](https://bitbucket.org/jibsen/tinf).
+
 # v0.1 - (2016-10-22)
 
 Added:
