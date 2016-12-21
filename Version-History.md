@@ -1,9 +1,9 @@
-# v1.0 - (2016-12-21)
+# v1.0 (2016-12-21)
 
 Added:
   * Support for SVGZ (compressed SVG) files; uses [tinf library](https://bitbucket.org/jibsen/tinf).
 
-# v0.1 - (2016-10-22)
+# v0.1 (2016-10-22)
 
 Added:
   * Almost whole NanoVG API - basic shapes, composite shapes, texts, images, paints, scissoring, transformations and state handling.
