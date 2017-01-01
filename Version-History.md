@@ -2,6 +2,7 @@
 
 Added:
   * Support for SVGZ (compressed SVG) files; uses [tinf library](https://bitbucket.org/jibsen/tinf).
+  * Compiled also for Windows x64.
 
 # v0.1 (2016-10-22)
 
